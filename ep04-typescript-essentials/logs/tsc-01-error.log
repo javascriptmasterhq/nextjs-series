@@ -1,0 +1,7 @@
+
+> jm-notes@0.1.0 typecheck
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+scratch/ep04/01-basics.ts(12,25): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.

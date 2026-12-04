@@ -1,0 +1,9 @@
+sort title:    Async all the things | Learn JS | Master reduce | Plan Ep 4 | Read the docs | Ship Ep 2
+sort newest:   Plan Ep 4 | Async all the things | Master reduce | Ship Ep 2 | Read the docs | Learn JS
+sort pinned:   Plan Ep 4 | Ship Ep 2 | Async all the things | Master reduce | Read the docs | Learn JS
+tag 'js':      Learn JS | Master reduce | Async all the things
+all tags:      async, js, nextjs, react, typescript, video
+isTag("video")       true
+isTag("reakt")       false
+isTag("typescript")  true
+fetchNote(6):  Plan Ep 4 [ 'video', 'typescript' ]
