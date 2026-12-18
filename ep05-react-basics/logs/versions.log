@@ -1,0 +1,8 @@
+$ node --version
+v24.22.3
+$ npm --version
+11.21.1
+$ npx next --version
+Next.js v16.4.6
+$ npx tsc --version
+Version 5.9.3

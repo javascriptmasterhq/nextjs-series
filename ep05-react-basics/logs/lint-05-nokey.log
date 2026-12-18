@@ -1,0 +1,6 @@
+
+/workspace/javascript-master/ep05/code/jm-notes/components/NoteList.tsx
+  20:9  error  Missing "key" prop for element in iterator  react/jsx-key
+
+✖ 1 problem (1 error, 0 warnings)
+

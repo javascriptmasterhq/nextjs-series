@@ -1,0 +1,8 @@
+shot 00-home.png {'url': 'localhost:3000/', 'title': 'JM Notes', 'click': {'x': 0.5, 'y': 0.713}}
+shot 01-ep04-notes.png {'url': 'localhost:3000/notes', 'title': 'JM Notes'}
+shot 02-step1-notecard.png {'url': 'localhost:3000/notes', 'title': 'JM Notes'}
+shot 03-step2-notelist.png {'url': 'localhost:3000/notes', 'title': 'JM Notes', 'click': {'x': 0.534, 'y': 0.176}}
+shot 04-filtered-react.png {'url': 'localhost:3000/notes?tag=react', 'title': 'JM Notes'}
+shot 05-empty-state.png {'url': 'localhost:3000/notes', 'title': 'JM Notes'}
+shot 06-challenge-pinned.png {'url': 'localhost:3000/notes', 'title': 'JM Notes'}
+done

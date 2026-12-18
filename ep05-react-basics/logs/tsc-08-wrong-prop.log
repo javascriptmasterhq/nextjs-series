@@ -1,0 +1,2 @@
+components/NoteList.tsx(21,21): error TS2322: Type '{ notes: Note; }' is not assignable to type 'IntrinsicAttributes & NoteCardProps'.
+  Property 'notes' does not exist on type 'IntrinsicAttributes & NoteCardProps'. Did you mean 'note'?

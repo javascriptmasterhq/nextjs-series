@@ -1,0 +1,8 @@
+
+> jm-notes@0.1.0 typecheck
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+scratch/ep05/challenge.tsx(22,46): error TS2322: Type '{ note: Note; pinned: boolean | undefined; }' is not assignable to type 'IntrinsicAttributes & NoteCardProps'.
+  Property 'pinned' does not exist on type 'IntrinsicAttributes & NoteCardProps'.
